@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Nova",
+    "slug": "nova-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "nova-app",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nova.carbtracker"
+    },
+    "android": {
+      "package": "com.nova.carbtracker",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Nova needs access to your photos so you can select a meal photo to analyze.",
+          "cameraPermission": "Nova needs access to your camera so you can photograph meals for carb estimation.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
+
